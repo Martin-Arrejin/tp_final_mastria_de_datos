@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="Strings.xsl"?>
+<string-table>
+	<category key="Str#" comment="Brushes - Acrylics">
+		<string key="17248_1" loc-id="17248_1" value="Paint and Blend"/>
+		<string key="17248_2" loc-id="17248_2" value="Opaque Bristle"/>
+		<string key="17248_3" loc-id="17248_3" value="Dry Flat"/>
+		<string key="17248_5" loc-id="17248_5" value="Wet Detail"/>
+		<string key="17248_6" loc-id="17248_6" value="Opaque Detail"/>
+		<string key="17248_7" loc-id="17248_7" value="Long Flat"/>
+		<string key="17248_9" loc-id="17248_9" value="Gel Wash"/>
+		<string key="17248_10" loc-id="17248_10" value="Wet Soft"/>
+		<string key="17248_12" loc-id="17248_12" value="Wet Thick"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Airbrushes">
+		<string key="17249_3" loc-id="17249_3" value="Soft"/>
+		<string key="17249_9" loc-id="17249_9" value="Pixel Spray"/>
+		<string key="17249_10" loc-id="17249_10" value="Coarse Spray"/>
+		<string key="17249_12" loc-id="17249_12" value="Sprinkle"/>
+		<string key="17249_14" loc-id="17249_14" value="Wild"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Artists' Oils">
+		<string key="17250_1" loc-id="17250_1" value="Smeary Bristle"/>
+		<string key="17250_2" loc-id="17250_2" value="Fan"/>
+		<string key="17250_3" loc-id="17250_3" value="Flat"/>
+		<string key="17250_4" loc-id="17250_4" value="Flat Tapered"/>
+		<string key="17250_5" loc-id="17250_5" value="Short"/>
+		<string key="17250_6" loc-id="17250_6" value="Filbert"/>
+		<string key="17250_7" loc-id="17250_7" value="Broad Clumpy"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Brave Oils">
+		<string key="17253_7" loc-id="17253_7" value="Buttery"/>
+		<string key="17253_8" loc-id="17253_8" value="Textured Stipple"/>
+		<string key="17253_9" loc-id="17253_9" value="Messy"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Buildup Ink">
+		<string key="17254_2" loc-id="17254_2" value="Broad Smooth"/>
+		<string key="17254_3" loc-id="17254_3" value="Crosshatch"/>
+		<string key="17254_5" loc-id="17254_5" value="Croquil"/>
+		<string key="17254_8" loc-id="17254_8" value="Thick n Thin"/>
+		<string key="17254_9" loc-id="17254_9" value="Coit"/>
+		<string key="17254_10" loc-id="17254_10" value="Jagged"/>
+		<string key="17254_11" loc-id="17254_11" value="Drippy"/>
+		<string key="17254_12" loc-id="17254_12" value="Leaky Pen"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Chalk">
+		<string key="17256_1" loc-id="17256_1" value="Basic Chalk"/>
+		<string key="17256_2" loc-id="17256_2" value="Fat Chalk"/>
+		<string key="17256_3" loc-id="17256_3" value="Sketch Chalk"/>
+		<string key="17256_6" loc-id="17256_6" value="Sharp Chalk"/>
+		<string key="17256_7" loc-id="17256_7" value="Square Chalk"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Conte">
+		<string key="17257_5" loc-id="17257_5" value="Dull Conte"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - F-X">
+		<string key="17260_1" loc-id="17260_1" value="Glow"/>
+		<string key="17260_2" loc-id="17260_2" value="Dappled Glow"/>
+		<string key="17260_4" loc-id="17260_4" value="Cloud"/>
+		<string key="17260_7" loc-id="17260_7" value="Small Lightning"/>
+		<string key="17260_14" loc-id="17260_14" value="Fairy Dust"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Glazing">
+		<string key="17262_1" loc-id="17262_1" value="Rough"/>
+		<string key="17262_3" loc-id="17262_3" value="Soft"/>
+		<string key="17262_4" loc-id="17262_4" value="Hard"/>
+		<string key="17262_10" loc-id="17262_10" value="Coarse Bristle"/>
+		<string key="17262_13" loc-id="17262_13" value="Rustic"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Glow Particles">
+		<string key="17263_1" loc-id="17263_1" value="Busted Seams"/>
+		<string key="17263_2" loc-id="17263_2" value="Sparkler"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Gouache">
+		<string key="17264_1" loc-id="17264_1" value="Soft"/>
+		<string key="17264_4" loc-id="17264_4" value="Flat"/>
+		<string key="17264_5" loc-id="17264_5" value="Thin Bristle"/>
+		<string key="17264_6" loc-id="17264_6" value="Thick Soft"/>
+		<string key="17264_9" loc-id="17264_9" value="Detail Opaque"/>
+		<string key="17264_12" loc-id="17264_12" value="Rake"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Oils">
+		<string key="17272_1" loc-id="17272_1" value="Impressionist"/>
+		<string key="17272_5" loc-id="17272_5" value="Soft"/>
+		<string key="17272_6" loc-id="17272_6" value="Medium Bristle"/>
+		<string key="17272_10" loc-id="17272_10" value="Hard Bristle"/>
+		<string key="17272_11" loc-id="17272_11" value="Thin Bristle"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Palette Knives">
+		<string key="17273_2" loc-id="17273_2" value="Loaded Palette Knife"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Pencils">
+		<string key="17275_4" loc-id="17275_4" value="Soft 2B"/>
+		<string key="17275_6" loc-id="17275_6" value="Soft 6B"/>
+		<string key="17275_10" loc-id="17275_10" value="Soft Grainy"/>
+		<string key="17275_11" loc-id="17275_11" value="Hard Grainy"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Sargent">
+		<string key="17281_1" loc-id="17281_1" value="Sargent"/>
+		<string key="17281_4" loc-id="17281_4" value="Wild Smeary"/>
+		<string key="17281_5" loc-id="17281_5" value="Quirky"/>
+		<string key="17281_7" loc-id="17281_7" value="Clumpy Grainy"/>
+		<string key="17281_9" loc-id="17281_9" value="Light Texture"/>
+		<string key="17281_11" loc-id="17281_11" value="Grainy Smear"/>
+		<string key="17281_12" loc-id="17281_12" value="Palette Knife"/>
+		<string key="17281_15" loc-id="17281_15" value="Liquid Sketcher"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Sponges">
+		<string key="17284_1" loc-id="17284_1" value="Soft"/>
+		<string key="17284_2" loc-id="17284_2" value="Grainy"/>
+		<string key="17284_3" loc-id="17284_3" value="Large Oily"/>
+		<string key="17284_4" loc-id="17284_4" value="Smeary"/>
+		<string key="17284_6" loc-id="17284_6" value="Glazing"/>
+		<string key="17284_7" loc-id="17284_7" value="Loaded Wet"/>
+		<string key="17284_8" loc-id="17284_8" value="Sea Sponge"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Sumi-e">
+		<string key="17285_3" loc-id="17285_3" value="Thick Blossom Brush"/>
+		<string key="17285_7" loc-id="17285_7" value="Tapered Brush"/>
+		<string key="17285_13" loc-id="17285_13" value="Thin Detail Brush"/>
+		<string key="17285_14" loc-id="17285_14" value="Wet Grainy Brush"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Thick Particles">
+		<string key="17292_3" loc-id="17292_3" value="Splatter"/>
+		<string key="17292_5" loc-id="17292_5" value="Soft Bristle"/>
+		<string key="17292_9" loc-id="17292_9" value="Furry Burst"/>
+		<string key="17292_11" loc-id="17292_11" value="Webby Chain"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Thin Particles">
+		<string key="17293_1" loc-id="17293_1" value="Furry Sprayer"/>
+		<string key="17293_2" loc-id="17293_2" value="Furry Tail"/>
+		<string key="17293_3" loc-id="17293_3" value="Furry"/>
+		<string key="17293_5" loc-id="17293_5" value="Flare"/>
+		<string key="17293_7" loc-id="17293_7" value="Grainy"/>
+		<string key="17293_8" loc-id="17293_8" value="Silk Rainbow"/>
+		<string key="17293_9" loc-id="17293_9" value="Silk Flower"/>
+		<string key="17293_10" loc-id="17293_10" value="Smokey Chain"/>
+		<string key="17293_11" loc-id="17293_11" value="Chunky"/>
+		<string key="17293_12" loc-id="17293_12" value="Concept Creature"/>
+		<string key="17293_13" loc-id="17293_13" value="Smokey Nucleus"/>
+		<string key="17293_14" loc-id="17293_14" value="Silk Ribbon"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Charcoal">
+		<string key="17297_3" loc-id="17297_3" value="Loose"/>
+		<string key="17297_4" loc-id="17297_4" value="Smeary"/>
+		<string key="17297_5" loc-id="17297_5" value="Soft"/>
+		<string key="17297_7" loc-id="17297_7" value="Dull Pencil"/>
+		<string key="17297_8" loc-id="17297_8" value="Light Pencil"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Markers">
+		<string key="17299_2" loc-id="17299_2" value="Chisel Tip"/>
+		<string key="17299_3" loc-id="17299_3" value="Felt"/>
+		<string key="17299_4" loc-id="17299_4" value="Worn"/>
+		<string key="17299_6" loc-id="17299_6" value="Dry Tip"/>
+		<string key="17299_7" loc-id="17299_7" value="Dirty"/>
+		<string key="17299_9" loc-id="17299_9" value="Fine Tip"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Pastels">
+		<string key="17300_2" loc-id="17300_2" value="Sketchy Pastel"/>
+		<string key="17300_3" loc-id="17300_3" value="Hard Rectangular Pastel"/>
+		<string key="17300_4" loc-id="17300_4" value="Worn Square Pastel"/>
+		<string key="17300_5" loc-id="17300_5" value="Dry Scratchy Pastel"/>
+		<string key="17300_6" loc-id="17300_6" value="Loose Rectangular Pastel"/>
+		<string key="17300_7" loc-id="17300_7" value="Soft Triangular Pastel"/>
+		<string key="17300_12" loc-id="17300_12" value="Oily Chunky Pastel"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Fluid - Build and Sculpt">
+		<string key="17304_10" loc-id="17304_10" value="Shape Builder"/>
+		<string key="17304_13" loc-id="17304_13" value="Wispy"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Fluid - Paint and Blend">
+		<string key="17305_2" loc-id="17305_2" value="Brushy"/>
+		<string key="17305_9" loc-id="17305_9" value="Smooth Sponge"/>
+		<string key="17305_12" loc-id="17305_12" value="Swoosh"/>
+		<string key="17305_13" loc-id="17305_13" value="Thick Bristle"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Watercolor">
+		<string key="17306_1" loc-id="17306_1" value="Bristle"/>
+		<string key="17306_2" loc-id="17306_2" value="Dry Brushy"/>
+		<string key="17306_3" loc-id="17306_3" value="Filbert"/>
+		<string key="17306_4" loc-id="17306_4" value="Large Scumble"/>
+		<string key="17306_5" loc-id="17306_5" value="Skies"/>
+		<string key="17306_6" loc-id="17306_6" value="Splat"/>
+		<string key="17306_7" loc-id="17306_7" value="Sponge"/>
+	</category>
+
+	<category key="CorelDRAW - Brush Categories">
+		<string key="aa.Recommended" value="Recommended Brushes"/>
+		<string key="Acrylics" value="Acrylics"/>
+		<string key="Airbrushes" value="Airbrushes"/>
+		<string key="Charcoal" value="Charcoal"/>
+		<string key="Digital Effects" value="Digital Effects"/>
+		<string key="Fluid" value="Fluid"/>
+		<string key="Glazing" value="Glazing"/>
+		<string key="Gouache" value="Gouache"/>
+		<string key="Inks" value="Inks"/>
+		<string key="Markers" value="Markers"/>
+		<string key="Oils" value="Oils"/>
+		<string key="Particles" value="Particles"/>
+		<string key="Pastels and Chalks" value="Pastels and Chalks"/>
+		<string key="Pencils" value="Pencils"/>
+		<string key="Sponges" value="Sponges"/>
+		<string key="Watercolor" value="Watercolor"/>
+	</category>
+
+	<category key="Str#" comment="Painter Papers Resource Names">
+		<string key="17500_1" loc-id="17500_1" value="Basic Paper"/>
+		<string key="17500_2" loc-id="17500_2" value="Small Dots"/>
+		<string key="17500_3" loc-id="17500_3" value="Artists Rough Paper"/>
+		<string key="17500_4" loc-id="17500_4" value="Sandy Pastel Paper"/>
+		<string key="17500_5" loc-id="17500_5" value="Rough Charcoal Paper"/>
+		<string key="17500_6" loc-id="17500_6" value="Retro Fabric"/>
+		<string key="17500_7" loc-id="17500_7" value="Hard Laid Paper"/>
+		<string key="17500_8" loc-id="17500_8" value="Gessoed Canvas"/>
+		<string key="17500_9" loc-id="17500_9" value="Fine Dots"/>
+		<string key="17500_10" loc-id="17500_10" value="Streaks"/>
+		<string key="17500_11" loc-id="17500_11" value="Wood Grain"/>
+		<string key="17500_12" loc-id="17500_12" value="Artists Canvas"/>
+		<string key="17500_13" loc-id="17500_13" value="Charcoal Paper"/>
+		<string key="17500_14" loc-id="17500_14" value="Simulated Woodgrain"/>
+		<string key="17500_15" loc-id="17500_15" value="Thick Handmade Paper"/>
+		<string key="17500_16" loc-id="17500_16" value="Coarse Cotton Canvas"/>
+		<string key="17500_17" loc-id="17500_17" value="Fine Hard Grain"/>
+		<string key="17500_18" loc-id="17500_18" value="Worn Pavement"/>
+		<string key="17500_20" loc-id="17500_20" value="Linen Canvas"/>
+		<string key="17500_21" loc-id="17500_21" value="Pebble Board"/>
+		<string key="17500_22" loc-id="17500_22" value="Hot Press"/>
+		<string key="17500_23" loc-id="17500_23" value="French Watercolor Paper"/>
+		<string key="17500_24" loc-id="17500_24" value="Marbled Substrate"/>
+		<string key="17500_25" loc-id="17500_25" value="Horned Paper"/>
+		<string key="17500_101" loc-id="17500_101" value="Cold Press Watercolor"/>
+		<string key="17500_102" loc-id="17500_102" value="Handmade Watercolor"/>
+		<string key="17500_103" loc-id="17500_103" value="Rough Watercolor"/>
+		<string key="17500_104" loc-id="17500_104" value="Soft Press Watercolor"/>
+		<string key="17500_105" loc-id="17500_105" value="Feather Land"/>
+		<string key="17500_106" loc-id="17500_106" value="Window Frost"/>
+		<string key="17500_107" loc-id="17500_107" value="Madness"/>
+		<string key="17500_108" loc-id="17500_108" value="Horizontal Chaos"/>
+		<string key="17500_109" loc-id="17500_109" value="Coarse Watercolor Paper"/>
+		<string key="17500_110" loc-id="17500_110" value="Handmade Laid Paper"/>
+		<string key="17500_200" loc-id="17500_200" value="Big Bumps"/>
+		<string key="17500_201" loc-id="17500_201" value="Thick Scratchy Sketch"/>
+		<string key="17500_202" loc-id="17500_202" value="Ribbed Pastel"/>
+		<string key="17500_203" loc-id="17500_203" value="Canvas"/>
+		<string key="17500_204" loc-id="17500_204" value="Long String Rice"/>
+		<string key="17500_205" loc-id="17500_205" value="Subtle Maze"/>
+		<string key="17500_206" loc-id="17500_206" value="Cane"/>
+		<string key="17500_207" loc-id="17500_207" value="Intricate Tracing"/>
+		<string key="17500_208" loc-id="17500_208" value="Metallic Bubbles"/>
+		<string key="17500_209" loc-id="17500_209" value="Subtle Cracks"/>
+		<string key="17500_210" loc-id="17500_210" value="Slick"/>
+		<string key="17500_211" loc-id="17500_211" value="Contrasty Random Cracks"/>
+		<string key="17500_212" loc-id="17500_212" value="Varied Corrugation"/>
+		<string key="17500_213" loc-id="17500_213" value="Big Canvas"/>
+		<string key="17500_214" loc-id="17500_214" value="River Rocks"/>
+		<string key="17500_215" loc-id="17500_215" value="Tri-Plaid"/>
+		<string key="17500_216" loc-id="17500_216" value="Etched"/>
+		<string key="17500_217" loc-id="17500_217" value="Concentric"/>
+		<string key="17500_218" loc-id="17500_218" value="Basket Weave"/>
+		<string key="17500_219" loc-id="17500_219" value="Relief"/>
+		<string key="17500_220" loc-id="17500_220" value="Standard Artist Canvas"/>
+		<string key="17500_222" loc-id="17500_222" value="Cold Pressed Watercolor"/>
+		<string key="17500_223" loc-id="17500_223" value="Italian Watercolor"/>
+		<string key="17500_224" loc-id="17500_224" value="Old Cotton Canvas"/>
+		<string key="17500_225" loc-id="17500_225" value="Coarse Chipboard"/>
+		<string key="17500_226" loc-id="17500_226" value="Concrete"/>
+		<string key="17500_227" loc-id="17500_227" value="Nubby Laid Paper"/>
+		<string key="17500_228" loc-id="17500_228" value="Textured Screen"/>
+		<string key="17500_229" loc-id="17500_229" value="Rough Sandy Paper"/>
+		<string key="17500_300" loc-id="17500_300" value="Handmade Paper"/>
+		<string key="17500_301" loc-id="17500_301" value="Mulberry Paper"/>
+		<string key="17500_302" loc-id="17500_302" value="Rough Gessoed Canvas"/>
+		<string key="17500_303" loc-id="17500_303" value="Rough Plaster"/>
+		<string key="17500_304" loc-id="17500_304" value="Woven"/>
+		<string key="17500_305" loc-id="17500_305" value="Bark"/>
+		<string key="17500_306" loc-id="17500_306" value="Greenery"/>
+		<string key="17500_307" loc-id="17500_307" value="Skin"/>
+		<string key="17500_308" loc-id="17500_308" value="Bricks"/>
+		<string key="17500_309" loc-id="17500_309" value="Metallic Plate"/>
+		<string key="17500_310" loc-id="17500_310" value="Diamond Plate"/>
+		<string key="17500_311" loc-id="17500_311" value="Carbon Fiber"/>
+	</category>
+
+	<!-- CDGO Brushes -->
+	<category key="categories">
+		<string key="Background Wash" value="Background Wash"/>
+		<string key="Embellish" value="Embellish"/>
+		<string key="Paint" value="Paint"/>
+		<string key="Sketch" value="Sketch"/>
+		<string key="Texture" value="Texture"/>
+	</category>
+
+	<category key="variants">
+		<string key="Soft" value="Soft"/>
+		<string key="Rough" value="Rough"/>
+		<string key="Chalk" value="Chalk"/>
+		<string key="Large Oily" value="Large Oily"/>
+		<string key="Skies" value="Skies"/>
+		<string key="Sandy" value="Sandy"/>
+		<string key="Glow" value="Glow"/>
+		<string key="Fairy Dust" value="Fairy Dust"/>
+		<string key="Chunky" value="Chunky"/>
+		<string key="Furry" value="Furry"/>
+		<string key="Grass" value="Grass"/>
+		<string key="Flower" value="Flower"/>
+		<string key="Ribbon" value="Ribbon"/>
+		<string key="Coral" value="Coral"/>
+		<string key="Sakura" value="Sakura"/>
+		<string key="Sparkles" value="Sparkles"/>
+		<string key="Bubbles" value="Bubbles"/>
+		<string key="Flat" value="Flat"/>
+		<string key="Spray" value="Spray"/>
+		<string key="Brushy" value="Brushy"/>
+		<string key="Swoosh" value="Swoosh"/>
+		<string key="Knife" value="Knife"/>
+		<string key="Pastel" value="Pastel"/>
+		<string key="Bristle" value="Bristle"/>
+		<string key="Drippy" value="Drippy"/>
+		<string key="Thin Brush" value="Thin Brush"/>
+		<string key="Chisel Tip" value="Chisel Tip"/>
+		<string key="Felt" value="Felt"/>
+		<string key="Soft 6B" value="Soft 6B"/>
+		<string key="Sprinkle" value="Sprinkle"/>
+		<string key="Crosshatch" value="Crosshatch"/>
+		<string key="Impressionist" value="Impressionist"/>
+		<string key="Coarse" value="Coarse"/>
+		<string key="Quirky" value="Quirky"/>
+		<string key="Wet Sponge" value="Wet Sponge"/>
+		<string key="Sea Sponge" value="Sea Sponge"/>
+		<string key="Splat" value="Splat"/>
+		<string key="Hairy" value="Hairy"/>
+	</category>
+	
+</string-table>

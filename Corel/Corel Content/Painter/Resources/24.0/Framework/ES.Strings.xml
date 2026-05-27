@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="Strings.xsl"?>
+<string-table>
+	<category key="Str#" comment="Brushes - Acrylics">
+		<string key="17248_1" loc-id="17248_1" value="Pintura y mezcla"/>
+		<string key="17248_2" loc-id="17248_2" value="Cerda opaca"/>
+		<string key="17248_3" loc-id="17248_3" value="Plano seco"/>
+		<string key="17248_5" loc-id="17248_5" value="Detalle húmedo"/>
+		<string key="17248_6" loc-id="17248_6" value="Detalle opaco"/>
+		<string key="17248_7" loc-id="17248_7" value="Plano largo"/>
+		<string key="17248_9" loc-id="17248_9" value="Gel lavado"/>
+		<string key="17248_10" loc-id="17248_10" value="Suave húmedo"/>
+		<string key="17248_12" loc-id="17248_12" value="Grueso húmedo"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Airbrushes">
+		<string key="17249_3" loc-id="17249_3" value="Suave"/>
+		<string key="17249_9" loc-id="17249_9" value="Diseminador de píxeles"/>
+		<string key="17249_10" loc-id="17249_10" value="Diseminación burda"/>
+		<string key="17249_12" loc-id="17249_12" value="Rociador"/>
+		<string key="17249_14" loc-id="17249_14" value="Salvaje"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Artists' Oils">
+		<string key="17250_1" loc-id="17250_1" value="Cerda manchada"/>
+		<string key="17250_2" loc-id="17250_2" value="Abanico"/>
+		<string key="17250_3" loc-id="17250_3" value="Sencillo"/>
+		<string key="17250_4" loc-id="17250_4" value="Estrecho plano"/>
+		<string key="17250_5" loc-id="17250_5" value="Corto"/>
+		<string key="17250_6" loc-id="17250_6" value="Avellana"/>
+		<string key="17250_7" loc-id="17250_7" value="Grumoso ancho"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Brave Oils">
+		<string key="17253_7" loc-id="17253_7" value="Cremoso"/>
+		<string key="17253_8" loc-id="17253_8" value="Punteado texturizado"/>
+		<string key="17253_9" loc-id="17253_9" value="Desordenado"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Buildup Ink">
+		<string key="17254_2" loc-id="17254_2" value="Liso ancho"/>
+		<string key="17254_3" loc-id="17254_3" value="Trama"/>
+		<string key="17254_5" loc-id="17254_5" value="Croquis"/>
+		<string key="17254_8" loc-id="17254_8" value="Grueso y fino"/>
+		<string key="17254_9" loc-id="17254_9" value="Marrón"/>
+		<string key="17254_10" loc-id="17254_10" value="Con dientes"/>
+		<string key="17254_11" loc-id="17254_11" value="Chorreante"/>
+		<string key="17254_12" loc-id="17254_12" value="Lápiz con fugas"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Chalk">
+		<string key="17256_1" loc-id="17256_1" value="Tiza básica"/>
+		<string key="17256_2" loc-id="17256_2" value="Tiza gruesa"/>
+		<string key="17256_3" loc-id="17256_3" value="Tiza para esbozar"/>
+		<string key="17256_6" loc-id="17256_6" value="Tiza afilada"/>
+		<string key="17256_7" loc-id="17256_7" value="Tiza cuadrada"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Conte">
+		<string key="17257_5" loc-id="17257_5" value="Lápiz conté sin brillo"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - F-X">
+		<string key="17260_1" loc-id="17260_1" value="Brillo"/>
+		<string key="17260_2" loc-id="17260_2" value="Brillo moteado"/>
+		<string key="17260_4" loc-id="17260_4" value="Nube"/>
+		<string key="17260_7" loc-id="17260_7" value="Relámpago pequeño"/>
+		<string key="17260_14" loc-id="17260_14" value="Polvo de hadas"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Glazing">
+		<string key="17262_1" loc-id="17262_1" value="Áspero"/>
+		<string key="17262_3" loc-id="17262_3" value="Suave"/>
+		<string key="17262_4" loc-id="17262_4" value="Duro"/>
+		<string key="17262_10" loc-id="17262_10" value="Cerda burda"/>
+		<string key="17262_13" loc-id="17262_13" value="Rústico"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Glow Particles">
+		<string key="17263_1" loc-id="17263_1" value="Costuras estropeadas"/>
+		<string key="17263_2" loc-id="17263_2" value="Bengala"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Gouache">
+		<string key="17264_1" loc-id="17264_1" value="Suave"/>
+		<string key="17264_4" loc-id="17264_4" value="Sencillo"/>
+		<string key="17264_5" loc-id="17264_5" value="Cerda fina"/>
+		<string key="17264_6" loc-id="17264_6" value="Suave grueso"/>
+		<string key="17264_9" loc-id="17264_9" value="Opaco detallado"/>
+		<string key="17264_12" loc-id="17264_12" value="Rastrillo"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Oils">
+		<string key="17272_1" loc-id="17272_1" value="Impresionista"/>
+		<string key="17272_5" loc-id="17272_5" value="Suave"/>
+		<string key="17272_6" loc-id="17272_6" value="Cerda media"/>
+		<string key="17272_10" loc-id="17272_10" value="Cerda dura"/>
+		<string key="17272_11" loc-id="17272_11" value="Cerda fina"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Palette Knives">
+		<string key="17273_2" loc-id="17273_2" value="Espátula cargada"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Pencils">
+		<string key="17275_4" loc-id="17275_4" value="Lápiz 2B suave"/>
+		<string key="17275_6" loc-id="17275_6" value="Lápiz 6B suave"/>
+		<string key="17275_10" loc-id="17275_10" value="Granular suave"/>
+		<string key="17275_11" loc-id="17275_11" value="Granular duro"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Sargent">
+		<string key="17281_1" loc-id="17281_1" value="Sargento"/>
+		<string key="17281_4" loc-id="17281_4" value="Manchado salvaje"/>
+		<string key="17281_5" loc-id="17281_5" value="Peculiar"/>
+		<string key="17281_7" loc-id="17281_7" value="Granular y grumoso"/>
+		<string key="17281_9" loc-id="17281_9" value="Textura ligera"/>
+		<string key="17281_11" loc-id="17281_11" value="Manchado y granular"/>
+		<string key="17281_12" loc-id="17281_12" value="Espátula"/>
+		<string key="17281_15" loc-id="17281_15" value="Esbozos líquidos"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Sponges">
+		<string key="17284_1" loc-id="17284_1" value="Suave"/>
+		<string key="17284_2" loc-id="17284_2" value="Rugoso"/>
+		<string key="17284_3" loc-id="17284_3" value="Oleoso grande"/>
+		<string key="17284_4" loc-id="17284_4" value="Manchado"/>
+		<string key="17284_6" loc-id="17284_6" value="Acristalamiento"/>
+		<string key="17284_7" loc-id="17284_7" value="Húmedo cargado"/>
+		<string key="17284_8" loc-id="17284_8" value="Esponja marina"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Sumi-e">
+		<string key="17285_3" loc-id="17285_3" value="Pincel de flor gruesa"/>
+		<string key="17285_7" loc-id="17285_7" value="Pincel estrecho"/>
+		<string key="17285_13" loc-id="17285_13" value="Pincel de detalle fino"/>
+		<string key="17285_14" loc-id="17285_14" value="Pincel húmedo y granular"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Thick Particles">
+		<string key="17292_3" loc-id="17292_3" value="Salpicaduras"/>
+		<string key="17292_5" loc-id="17292_5" value="Cerda suave"/>
+		<string key="17292_9" loc-id="17292_9" value="Explosión de peluche"/>
+		<string key="17292_11" loc-id="17292_11" value="Cadena de red"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Thin Particles">
+		<string key="17293_1" loc-id="17293_1" value="Diseminador de efecto de peluche"/>
+		<string key="17293_2" loc-id="17293_2" value="Cola de peluche"/>
+		<string key="17293_3" loc-id="17293_3" value="Peluche"/>
+		<string key="17293_5" loc-id="17293_5" value="Destello"/>
+		<string key="17293_7" loc-id="17293_7" value="Rugoso"/>
+		<string key="17293_8" loc-id="17293_8" value="Arcoíris de seda"/>
+		<string key="17293_9" loc-id="17293_9" value="Flor de seda"/>
+		<string key="17293_10" loc-id="17293_10" value="Cadena ahumada"/>
+		<string key="17293_11" loc-id="17293_11" value="Con trozos"/>
+		<string key="17293_12" loc-id="17293_12" value="Criatura conceptual"/>
+		<string key="17293_13" loc-id="17293_13" value="Centro ahumado"/>
+		<string key="17293_14" loc-id="17293_14" value="Listón de seda"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Charcoal">
+		<string key="17297_3" loc-id="17297_3" value="Holgado"/>
+		<string key="17297_4" loc-id="17297_4" value="Manchado"/>
+		<string key="17297_5" loc-id="17297_5" value="Suave"/>
+		<string key="17297_7" loc-id="17297_7" value="Lápiz sin brillo"/>
+		<string key="17297_8" loc-id="17297_8" value="Lápiz ligero"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Markers">
+		<string key="17299_2" loc-id="17299_2" value="Punta de cincel"/>
+		<string key="17299_3" loc-id="17299_3" value="Fieltro"/>
+		<string key="17299_4" loc-id="17299_4" value="Gastado"/>
+		<string key="17299_6" loc-id="17299_6" value="Punta seca"/>
+		<string key="17299_7" loc-id="17299_7" value="Sucio"/>
+		<string key="17299_9" loc-id="17299_9" value="Punta fina"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Pastels">
+		<string key="17300_2" loc-id="17300_2" value="Pintura pastel esbozada"/>
+		<string key="17300_3" loc-id="17300_3" value="Pintura pastel rectangular y dura"/>
+		<string key="17300_4" loc-id="17300_4" value="Pintura pastel cuadrada y gastada"/>
+		<string key="17300_5" loc-id="17300_5" value="Pintura pastel seca y áspera"/>
+		<string key="17300_6" loc-id="17300_6" value="Pintura pastel holgada y rectangular"/>
+		<string key="17300_7" loc-id="17300_7" value="Pintura pastel suave y triangular"/>
+		<string key="17300_12" loc-id="17300_12" value="Pintura pastel espesa y oleosa"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Fluid - Build and Sculpt">
+		<string key="17304_10" loc-id="17304_10" value="Creador de formas"/>
+		<string key="17304_13" loc-id="17304_13" value="Tenue"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Fluid - Paint and Blend">
+		<string key="17305_2" loc-id="17305_2" value="Con pinceladas"/>
+		<string key="17305_9" loc-id="17305_9" value="Esponja suave"/>
+		<string key="17305_12" loc-id="17305_12" value="Efecto de giro"/>
+		<string key="17305_13" loc-id="17305_13" value="Cerda gruesa"/>
+	</category>
+
+	<category key="Str#" comment="Brushes - Watercolor">
+		<string key="17306_1" loc-id="17306_1" value="Cerda"/>
+		<string key="17306_2" loc-id="17306_2" value="Con pinceladas secas"/>
+		<string key="17306_3" loc-id="17306_3" value="Avellana"/>
+		<string key="17306_4" loc-id="17306_4" value="Difumino grande"/>
+		<string key="17306_5" loc-id="17306_5" value="Cielos"/>
+		<string key="17306_6" loc-id="17306_6" value="Salpicar"/>
+		<string key="17306_7" loc-id="17306_7" value="Esponja"/>
+	</category>
+
+	<category key="CorelDRAW - Brush Categories">
+		<string key="aa.Recommended" value="Pinceles recomendados"/>
+		<string key="Acrylics" value="Acrílicos"/>
+		<string key="Airbrushes" value="Aerógrafos"/>
+		<string key="Charcoal" value="Carboncillo"/>
+		<string key="Digital Effects" value="Efectos digitales"/>
+		<string key="Fluid" value="Fluido"/>
+		<string key="Glazing" value="Acristalamiento"/>
+		<string key="Gouache" value="Témpera"/>
+		<string key="Inks" value="Tintas"/>
+		<string key="Markers" value="Rotuladores"/>
+		<string key="Oils" value="Óleos"/>
+		<string key="Particles" value="Partículas"/>
+		<string key="Pastels and Chalks" value="Colores pasteles y tizas"/>
+		<string key="Pencils" value="Lápices"/>
+		<string key="Sponges" value="Esponjas"/>
+		<string key="Watercolor" value="Acuarela"/>
+	</category>
+
+	<category key="Str#" comment="Painter Papers Resource Names">
+		<string key="17500_1" loc-id="17500_1" value="Papel básico"/>
+		<string key="17500_2" loc-id="17500_2" value="Puntos pequeños"/>
+		<string key="17500_3" loc-id="17500_3" value="Papel rugoso para artistas"/>
+		<string key="17500_4" loc-id="17500_4" value="Papel arenoso pastel"/>
+		<string key="17500_5" loc-id="17500_5" value="Papel carbónico rugoso"/>
+		<string key="17500_6" loc-id="17500_6" value="Tela retro"/>
+		<string key="17500_7" loc-id="17500_7" value="Papel verjurado duro"/>
+		<string key="17500_8" loc-id="17500_8" value="Lienzo con gesso"/>
+		<string key="17500_9" loc-id="17500_9" value="Puntos finos"/>
+		<string key="17500_10" loc-id="17500_10" value="Manchas"/>
+		<string key="17500_11" loc-id="17500_11" value="Grano madera"/>
+		<string key="17500_12" loc-id="17500_12" value="Lienzo de artista"/>
+		<string key="17500_13" loc-id="17500_13" value="Papel carbónico"/>
+		<string key="17500_14" loc-id="17500_14" value="Veteado simulado"/>
+		<string key="17500_15" loc-id="17500_15" value="Papel hecho a mano grueso"/>
+		<string key="17500_16" loc-id="17500_16" value="Lienzo de algodón grueso"/>
+		<string key="17500_17" loc-id="17500_17" value="Grano duro fino"/>
+		<string key="17500_18" loc-id="17500_18" value="Pavimento desgastado"/>
+		<string key="17500_20" loc-id="17500_20" value="Lienzo de lino"/>
+		<string key="17500_21" loc-id="17500_21" value="Tablero de piedras"/>
+		<string key="17500_22" loc-id="17500_22" value="Prensa en caliente"/>
+		<string key="17500_23" loc-id="17500_23" value="Papel acuarelado francés"/>
+		<string key="17500_24" loc-id="17500_24" value="Sustrato jaspeado"/>
+		<string key="17500_25" loc-id="17500_25" value="Horned Paper"/>
+		<string key="17500_101" loc-id="17500_101" value="Acuarela de prensa en frío"/>
+		<string key="17500_102" loc-id="17500_102" value="Acuarela hecha a mano"/>
+		<string key="17500_103" loc-id="17500_103" value="Acuarela rugosa"/>
+		<string key="17500_104" loc-id="17500_104" value="Acuarela de presión suave"/>
+		<string key="17500_105" loc-id="17500_105" value="Tierra de plumas"/>
+		<string key="17500_106" loc-id="17500_106" value="Escarcha en la ventana"/>
+		<string key="17500_107" loc-id="17500_107" value="Locura"/>
+		<string key="17500_108" loc-id="17500_108" value="Caos horizontal"/>
+		<string key="17500_109" loc-id="17500_109" value="Papel grueso para acuarela"/>
+		<string key="17500_110" loc-id="17500_110" value="Papel verjurado a mano"/>
+		<string key="17500_200" loc-id="17500_200" value="Grandes saltos"/>
+		<string key="17500_201" loc-id="17500_201" value="Bosquejo grueso rayado"/>
+		<string key="17500_202" loc-id="17500_202" value="Pastel estriado"/>
+		<string key="17500_203" loc-id="17500_203" value="Lienzo"/>
+		<string key="17500_204" loc-id="17500_204" value="Arroz de grano largo"/>
+		<string key="17500_205" loc-id="17500_205" value="Laberinto sutil"/>
+		<string key="17500_206" loc-id="17500_206" value="Bastón"/>
+		<string key="17500_207" loc-id="17500_207" value="Rastreo complejo"/>
+		<string key="17500_208" loc-id="17500_208" value="Burbujas metálicas"/>
+		<string key="17500_209" loc-id="17500_209" value="Grietas sutiles"/>
+		<string key="17500_210" loc-id="17500_210" value="Escurridizo"/>
+		<string key="17500_211" loc-id="17500_211" value="Grietas aleatorias contrastadas"/>
+		<string key="17500_212" loc-id="17500_212" value="Corrugación variada"/>
+		<string key="17500_213" loc-id="17500_213" value="Lienzo grande"/>
+		<string key="17500_214" loc-id="17500_214" value="Rocas del río"/>
+		<string key="17500_215" loc-id="17500_215" value="Trama a cuadros"/>
+		<string key="17500_216" loc-id="17500_216" value="Grabado"/>
+		<string key="17500_217" loc-id="17500_217" value="Concéntrico"/>
+		<string key="17500_218" loc-id="17500_218" value="Trama de canasta"/>
+		<string key="17500_219" loc-id="17500_219" value="Relieve"/>
+		<string key="17500_220" loc-id="17500_220" value="Lienzo estándar de artista"/>
+		<string key="17500_222" loc-id="17500_222" value="Acuarela prensada en frío"/>
+		<string key="17500_223" loc-id="17500_223" value="Acuarela italiana"/>
+		<string key="17500_224" loc-id="17500_224" value="Lienzo de algodón antiguo"/>
+		<string key="17500_225" loc-id="17500_225" value="Tablero aglomerado grueso"/>
+		<string key="17500_226" loc-id="17500_226" value="Asfalto"/>
+		<string key="17500_227" loc-id="17500_227" value="Papel verjurado nudoso"/>
+		<string key="17500_228" loc-id="17500_228" value="Pantalla texturada"/>
+		<string key="17500_229" loc-id="17500_229" value="Papel rugoso arenoso"/>
+		<string key="17500_300" loc-id="17500_300" value="Papel hecho a mano"/>
+		<string key="17500_301" loc-id="17500_301" value="Papel morera"/>
+		<string key="17500_302" loc-id="17500_302" value="Lienzo con gesso rugoso"/>
+		<string key="17500_303" loc-id="17500_303" value="Revoque rugoso"/>
+		<string key="17500_304" loc-id="17500_304" value="Tramado"/>
+		<string key="17500_305" loc-id="17500_305" value="Corteza"/>
+		<string key="17500_306" loc-id="17500_306" value="Vegetación"/>
+		<string key="17500_307" loc-id="17500_307" value="Piel"/>
+		<string key="17500_308" loc-id="17500_308" value="Ladrillos"/>
+		<string key="17500_309" loc-id="17500_309" value="Plancha metálica"/>
+		<string key="17500_310" loc-id="17500_310" value="Plancha de diamante"/>
+		<string key="17500_311" loc-id="17500_311" value="Fibra de carbono"/>
+	</category>
+
+	<!-- CDGO Brushes -->
+	<category key="categories">
+		<string key="Background Wash" value="Lavado de fondo"/>
+		<string key="Embellish" value="Embellecer"/>
+		<string key="Paint" value="Cuadro"/>
+		<string key="Sketch" value="Realización de esbozos"/>
+		<string key="Texture" value="Texturas"/>
+	</category>
+
+	<category key="variants">
+		<string key="Soft" value="Suave"/>
+		<string key="Rough" value="Áspero"/>
+		<string key="Chalk" value="Tiza"/>
+		<string key="Large Oily" value="Oleoso grande"/>
+		<string key="Skies" value="Cielos"/>
+		<string key="Sandy" value="Arenoso"/>
+		<string key="Glow" value="Brillo"/>
+		<string key="Fairy Dust" value="Polvo de hadas"/>
+		<string key="Chunky" value="Con trozos"/>
+		<string key="Furry" value="Peluche"/>
+		<string key="Grass" value="Hierba"/>
+		<string key="Flower" value="Flor"/>
+		<string key="Ribbon" value="Cinta"/>
+		<string key="Coral" value="Coral"/>
+		<string key="Sakura" value="Cerezo"/>
+		<string key="Sparkles" value="Destellos"/>
+		<string key="Bubbles" value="Burbujas"/>
+		<string key="Flat" value="Sencillo"/>
+		<string key="Spray" value="Aerosol"/>
+		<string key="Brushy" value="Con pinceladas"/>
+		<string key="Swoosh" value="Efecto de giro"/>
+		<string key="Knife" value="Cuchillo"/>
+		<string key="Pastel" value="Pastel"/>
+		<string key="Bristle" value="Cerda"/>
+		<string key="Drippy" value="Chorreante"/>
+		<string key="Thin Brush" value="Pincel fino"/>
+		<string key="Chisel Tip" value="Punta de cincel"/>
+		<string key="Felt" value="Fieltro"/>
+		<string key="Soft 6B" value="Lápiz 6B suave"/>
+		<string key="Sprinkle" value="Rociador"/>
+		<string key="Crosshatch" value="Trama"/>
+		<string key="Impressionist" value="Impresionista"/>
+		<string key="Coarse" value="Grueso"/>
+		<string key="Quirky" value="Peculiar"/>
+		<string key="Wet Sponge" value="Esponja mojada"/>
+		<string key="Sea Sponge" value="Esponja marina"/>
+		<string key="Splat" value="Salpicar"/>
+		<string key="Hairy" value="Peludo"/>
+	</category>
+	
+</string-table>
